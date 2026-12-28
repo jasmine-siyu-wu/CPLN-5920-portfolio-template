@@ -1,33 +1,34 @@
 # MUSA 5080 — Student Portfolio Template
 
-Your portfolio for **Public Policy Analytics**, Fall 2026.
+CPLN 5920 / MUSA 5080 | University of Pennsylvania
 
-Everything you publish for this course lives here: weekly notes, assignments,
-and your final project. By December it's a public, professional artifact you
-can send to employers.
+This repository is the starting point for your **Public Policy Analytics** portfolio. Throughout the semester, you will use it to document your weekly notes, assignments, and final project.
 
-**See what you're building toward:** [Dr. Delmelle's example portfolio](https://ecdelmelle.github.io/MUSA-5080-instructor-portolio/)
+By the end of the course, you will have a professional portfolio that you can share with prospective employers.
+
+**See what you're building toward:** [Jasmine's example portfolio](https://ecdelmelle.github.io/MUSA-5080-instructor-portolio/)
 
 ---
 
-## Setup instructions are on Canvas
+## Getting started
 
-Do not follow setup steps from this file or from anywhere else in this repo.
+Follow the Week 1 setup instructions provided on Canvas.
 
-> **Canvas → Files → `session1_student_handout.md`**
+> **Canvas → Files → `session1_student_handout.md`** (That handout is the only current version.)
 
-That handout is the only current version. 
+
+Canvas is the primary platform for course materials, assignment instructions, deadlines, and announcements. GitHub is where you maintain and publish your analytical work.
 
 ---
 
 ## What's in here
 
 ```
-index.qmd            your homepage
+index.qmd            your portfolio homepage
 about.qmd            about you
-weekly-notes/        one file per week
-assignments/         graded work
-_quarto.yml          site settings (nav, theme)
+weekly-notes/        one learning note per week
+assignments/         your completed assignments
+_quarto.yml          site settings (navigation and theme)
 docs/                the generated website — never edit
 ```
 
@@ -36,19 +37,37 @@ navigation automatically. You don't need to edit `_quarto.yml` to add a page.
 
 ---
 
-## The weekly loop
+## Weekly workflow
 
 ```
-Edit in RStudio → Save → Render → Commit → Push → wait 2 min → refresh live site
+Download materials from Canvas
+            ↓
+Organ files in your local project
+            ↓
+Analyze and write in RStudio
+            ↓
+Save → Render → Commit → Push
+            ↓
+Wait 2 min
+            ↓
+Refresh and verify your live website
 ```
 
-Every week, all semester. Save is not render. Render is not push.
+Every week, all semester. 
+
+Save is not render. Render is not commit. Commit is not push.
 
 ---
 
 ## Getting help
 
-- **In class:** ask two neighbors, then raise your hand
-- **Canvas discussion board:** post it — someone else has the same problem
-- **Office hours:** see the syllabus
-- **Email:** delmelle@design.upenn.edu
+- **In class:** Work with your classmates and ask questions.
+- **Canvas discussion board:** Post general technical questions — someone else has the same problem.
+- **Office hours:** See the course syllabus.
+- **Email:** jsiyuwu@design.upenn.edu
+
+---
+
+## Acknowledgments
+
+Adapted from the original [MUSA 5080 portfolio template](https://github.com/ECDelmelle/MUSA-5080-portfolio-template) developed by Dr. Elizabeth Delmelle.

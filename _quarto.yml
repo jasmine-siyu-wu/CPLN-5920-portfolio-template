@@ -19,14 +19,16 @@ website:
         text: "Assignments"
     right:
       - icon: github
-        href: https://github.com/YOUR-USERNAME-HERE/MUSA-5080-portfolio      # <-- CHANGE THIS
+        href: https://github.com/YOUR-USERNAME/YOUR-REPOSITORY      # <-- CHANGE THIS
 
 format:
   html:
-    theme: cosmo
+    theme: cosmo # <-- YOU CAN CHANGE THIS TO ANY BOOTSTRAP THEME YOU LIKE
     toc: true
+    toc-depth: 3
     code-fold: false
     code-tools: true
+    smooth-scroll: true
 
 execute:
   freeze: auto

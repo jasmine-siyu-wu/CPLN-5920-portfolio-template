@@ -1,26 +1,28 @@
 ---
 title: "Week 1: Getting Set Up"
-description: "First impressions, and getting the workflow running."
-date: 2026-08-28
+description: "Introduction to Public Policy Analytics, and getting the workflow running."
+date: 2027-01-26
 ---
 
 ## What We Did
 
 <!-- CHANGE THIS: replace with your own notes -->
 
-Set up the portfolio workflow: made a repository from a template, cloned it with
-GitHub Desktop, edited files in RStudio, rendered with Quarto, and published to
+Set up the portfolio workflow: created a repository from
+a template, cloned it with GitHub Desktop, edited files
+in RStudio, rendered with Quarto, and published to
 GitHub Pages.
 
 ## Key Concepts
 
 Three places a file can live:
 
-1. **My computer** — where I edit
-2. **GitHub.com** — where it's stored
-3. **My live site** — what the world sees
+1. **My computer** — where I edit and analyze
+2. **GitHub.com** — where my work is version-controlled
+3. **My live site** — where my published work is displayed
 
-The loop: **Edit → Save → Render → Commit → Push → wait → refresh**
+The weekly workflow: **Edit → Save → Render → Commit → Push → wait → Refresh**
+
 
 ## Proving R Works
 

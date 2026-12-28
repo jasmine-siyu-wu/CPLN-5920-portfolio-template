@@ -2,24 +2,38 @@
 title: "About Me"
 ---
 
+
 ## Background
 
-<!-- CHANGE THIS -->
+<!-- Replace with your own introduction -->
 
-Write a few paragraphs about yourself here: where you came from before MUSA,
-what drew you to urban spatial analytics, and what you're hoping to do with it.
+Write a few paragraphs about yourself, your academic and professional background,
+your research interests, and what you hope to learn in this course.
 
-## Skills
+
+## Interests
+
+<!-- Update with your own interests -->
+
+- [Research or policy interest]
+- [Analytical or methodological interest]
+- [Professional interest]
+
+
+
+## Technical Skills
 
 <!-- CHANGE THIS: update this through the semester as it becomes true -->
 
-- **Languages & Tools:** R, Quarto, Git
-- **Spatial:** (add as you learn)
+- **Programming & Tools:** R, Quarto, Git
+- **Spatial analysis:** [Add as you learn]
 - **Data:** US Census / ACS via `tidycensus`
 
 ## Contact
 
-<!-- CHANGE THIS -->
+<!-- Customize these links. Remove any you prefer not to share. -->
 
 - Email: your-email@upenn.edu
 - GitHub: [@your-username](https://github.com/your-username)
+- LinkedIn: [Your profile](https://www.linkedin.com/)
+

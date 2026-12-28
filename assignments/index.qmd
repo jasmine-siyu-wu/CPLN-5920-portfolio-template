@@ -1,6 +1,6 @@
 ---
 title: "Assignments"
-description: "Graded work for MUSA 5080."
+description: "Applied data science and public policy analysis."
 listing:
   contents: "*.qmd"
   sort: "date desc"
@@ -10,5 +10,8 @@ listing:
   filter-ui: false
 ---
 
-Completed assignments for MUSA 5080. New assignments appear here automatically
-once you add the `.qmd` file to this folder and render.
+Completed assignments for Public Policy Analytics
+(CPLN 5920 / MUSA 5080).
+
+New assignments appear here automatically once you add
+the `.qmd` file to this folder and render your website.
