@@ -6,7 +6,7 @@ This repository is the starting point for your **Public Policy Analytics** portf
 
 By the end of the course, you will have a professional portfolio that you can share with prospective employers.
 
-**See what you're building toward:** [Jasmine's example portfolio](https://ecdelmelle.github.io/MUSA-5080-instructor-portolio/)
+**See what you're building toward:** [Jasmine's example portfolio](https://jasmine-siyu-wu.github.io/CPLN-5920-instructor-portfolio/)
 
 ---
 
